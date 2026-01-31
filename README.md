@@ -15,7 +15,9 @@ pip install -r requirements.txt
 
 ## Execution Workflow
 
-The pipeline is organized into modular scripts. Follow the steps below in order (or just run the specific scripts based on your need):
+The pipeline is organized into modular stages. **Please review all `TODO` annotations within the source code**, as these markers indicate where you must adjust filepaths, filenames, and parameters to match your specific fMRI dataset and local environment.
+
+You may execute the full pipeline in the order listed below or run specific modules as needed.
 
 ### 1. Parcellation from raw fMRI data
 - Choose your fMRI dataset, set the input folder with the `.nii.gz.` files.
