@@ -73,9 +73,12 @@ if __name__ == "__main__":
     np.savez(f'{dataset}_oi_{N}_mts1', data=m_c1)
 
 
-# ADHD-200 routine
-def pad_ids(id_list, length=7):
-    return [str(x).zfill(length) for x in id_list]
+# For ADHD-200 use the routine, below or see Computing_Hypergraph_Spectral_Features_(Mean_tubal_scalars_profiles ADHD-200).ipynb
+# in notebooks folder of this project.
+
+# # ADHD-200 routine
+# def pad_ids(id_list, length=7):
+#     return [str(x).zfill(length) for x in id_list]
 
 # csv_path = '/Volumes/SSD500/ADHD200 Preproc Athena/ADHD200_AAL_TCs_filtfix/NYU/NYU_phenotypic.csv'
 # adhd200 = pd.read_csv(csv_path)

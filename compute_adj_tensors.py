@@ -31,7 +31,7 @@ class BrainHyperGraph:
             {
                 #"tc": metrics_tensor[i, 0, 0].item(),
                 #"dtc": metrics_tensor[i, 0, 1].item(),
-                "Oinfo": metrics_tensor[i, 0, 2].item(),
+                "Oinfo": metrics_tensor[i, 0, 0].item(),
                 #"Sinfo": metrics_tensor[i, 0, 3].item(),
                 "nplets": triplets[i]
             }

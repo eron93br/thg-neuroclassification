@@ -10,8 +10,11 @@ scipy
 matplotlib
 seaborn
 imageio==2.19.3
-scikit-learn==1.8.0
+scikit-learn==1.6.0
 thoi==0.2.35
 more-itertools==9.1.0
 jupyterlab==4.5.3
 torch
+optuna
+xgboost
+catboost
