@@ -1,14 +1,28 @@
 # thg-neuroclassification
 
-## Modules detailed
+## Environment Setup
 
-1. Parcellation from raw fMRI data.
-2. Time Series Normalization.
-3. Hypergraph Construction using OI metric.
-4. Computation of $\mathcal{M}$
-5. Computation of Mean Tubal Scalars Profiles.
-6. Machine Learning Experiment.
+To ensure reproducibility, it is recommended to use a virtual environment (e.g., venv or conda). Install the necessary dependencies using the provided `requirements.txt` file:
 
+```
+pip install -r requirements.txt
+```
+
+## Execution Workflow
+
+The pipeline is organized into modular scripts. Follow the steps below in order (or just run the specific scripts based on your need):
+
+### 1. Parcellation from raw fMRI data.
+    - Choose your fMRI dataset, set the input folder with the `.nii.gz.` files.
+    - Run `python parcellation.py`.  Note that generates the parcellated time series in the output folder defined. 
+    
+### 2. Time Series Normalization
+    - Based on the previous step defined time series, performs temporal normalization.
+    - Run `python postprocessing.py`. The output will be the normalize time series in the output folder defined. 
+    
+### 3. Hypergraph Construction using OI metric.
+    - Constructs high-order functional brain networks using the O-information (OI) metric to capture multi-node interactions.
+    
 
 ## Acknowledgments
 
