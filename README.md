@@ -12,19 +12,22 @@ pip install -r requirements.txt
 
 The pipeline is organized into modular scripts. Follow the steps below in order (or just run the specific scripts based on your need):
 
-### 1. Parcellation from raw fMRI data.
-    - Choose your fMRI dataset, set the input folder with the `.nii.gz.` files.
-    - Run `python parcellation.py`.  Note that generates the parcellated time series in the output folder defined. 
+### 1. Parcellation from raw fMRI data
+- Choose your fMRI dataset, set the input folder with the `.nii.gz.` files.
+- Run `python parcellation.py`.  Note that generates the parcellated time series in the output folder defined. 
     
 ### 2. Time Series Normalization
-    - Based on the previous step defined time series, performs temporal normalization.
-    - Run `python postprocessing.py`. The output will be the normalize time series in the output folder defined. 
+- Based on the previous step defined time series, performs temporal normalization.
+- Run `python postprocessing.py`. The output will be the normalize time series in the output folder defined. 
     
 ### 3. Hypergraph Construction using OI metric.
-    - Constructs high-order functional brain networks using the O-information (OI) metric to capture multi-node interactions.
-    
+- Constructs high-order functional brain networks by calculating adjacency tensors based on the extracted fMRI time series. This stage utilizes the O-information (OI) metric.
+- Run `python compute_adj_tensors.py`. One more time, please adjust the correspondent folders filepaths and filenames.
+
+### 4. Computation of the $\mathcal{M}$ matrices (feature extraction)
+- Constructs high-order functional brain networks using the O-information (OI) metric to capture multi-node interactions.
+
 
 ## Acknowledgments
-
 
 This work was supported in part by CNPq under grant no. 140151/ 2022–2, 442238/2023–1, 312935/2023–4 and 405903/2023–5, CAPES under grant no. 88881.311848/2018–01, 88887.899136/2023–00, and FACEPE under grant no. APQ-1226–3.04/22.
