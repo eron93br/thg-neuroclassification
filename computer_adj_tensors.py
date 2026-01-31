@@ -14,14 +14,18 @@ def build_adjacency_tensors(file, N):
     joined = [''.join(tup) for tup in tlabels]
     triangles_labels = [tuple(literal_eval(s)) for s in joined]
 
-    # Metricas disponiveis nos calculos do thoi
+    # metrics avaliable on Thoi library, adjust here if you want a different metric!
     hoi = df['Oinfo']
-
-    # definir tensores zerados
+    # hoi = df['Oinfo']
+    # hoi =  df['dtc']
+    # hoi = df['tc']
+    # hoi = df['Sinfo']
+    
+    # Set initial tensors with zero values
     Zero_tensor = np.zeros(np.full(M, N))
     A_tensor = Zero_tensor.copy()
 
-    # popular os tensores baseado na logica
+    # Place the tensor values 
     for i, ind in enumerate(triangles_labels):
         permut = list(permutations(ind))
         for p in permut:
