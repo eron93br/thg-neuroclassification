@@ -4,7 +4,7 @@ import pandas as pd
 from sklearn.preprocessing import StandardScaler
 
 # TODO: Define the folder containing the .csv files
-folder_path = 'parcellation_time_series'
+folder_path = 'COBRE_parcellation_time_series'
 
 # Initialize a StandardScaler for z-score normalization
 scaler = StandardScaler()

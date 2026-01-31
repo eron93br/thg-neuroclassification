@@ -7,10 +7,10 @@ from tqdm import tqdm
 
 # Settings
 # TODO: adjust here the folder that you .nii.gz files are located
-folder_path = "fMRI_nii"
+folder_path = "COBRE_fMRI"
 # TODO: adjust here the output folder that you want to locate the .csv files related to the time series
-output_folder = "parcellation_time_series"
-atlas_path = "AAL_resampled.nii" # Ensure this is in MNI space
+output_folder = "COBRE_parcellation_time_series"
+atlas_path = "assets/AAL_resampled.nii" # Ensure this is in MNI space
 os.makedirs(output_folder, exist_ok=True)
 
 # 1. Initialize the Masker (Handles resampling and averaging automatically)

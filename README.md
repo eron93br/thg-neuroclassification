@@ -30,10 +30,13 @@ You may execute the full pipeline in the order listed below or run specific modu
 ### 3. Hypergraph Construction using OI metric.
 - Constructs high-order functional brain networks by calculating adjacency tensors based on the extracted fMRI time series. This stage utilizes the O-information (OI) metric.
 - Run `python compute_adj_tensors.py`. One more time, please adjust the correspondent folders filepaths and filenames.
+- NOTE: This process take some time based on the size of your fMRI dataset! COBRE ≈ 8 minutes, ADHD-200 (NYU) ≈ 11 minutes.
 
 ### 4. Computation of the $\mathcal{M}$ matrices (feature extraction)
 - Constructs high-order functional brain networks using the O-information (OI) metric to capture multi-node interactions.
+- Run `feature_extraction.py`. Note that this step needs the phenotypic associated with your dataset. The files correspondents to fMRI files from COBRE/ADHD-200 are available in assets folder (`fMRI_labels.csv` and `NYU_phenotypic.csv`).
 
+### 5. 
 
 ## Acknowledgments
 
