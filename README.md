@@ -1,5 +1,10 @@
 # thg-neuroclassification
 
+Python code implementation related to the article **_Tensor-Based Hypergraph Learning for
+Schizophrenia and ADHD Classification_**. 
+
+**Authors: Eronides F. da Silva Neto, Breno C. Bispo and Juliano B. Lima.**
+
 ## Environment Setup
 
 To ensure reproducibility, it is recommended to use a virtual environment (e.g., venv or conda). Install the necessary dependencies using the provided `requirements.txt` file:
