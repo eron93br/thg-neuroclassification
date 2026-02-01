@@ -208,9 +208,7 @@ def evaluate_model_lasso_general(
         X_train_outer, X_test_outer = X[train_idx], X[test_idx]
         y_train_outer, y_test_outer = y[train_idx], y[test_idx]
 
-        # ==========================================================
-        # 1. LASSO FEATURE SELECTION (OUTER TRAIN ONLY)
-        # ==========================================================
+        # LASSO feature selection perforemd only in outer train
         lasso = Pipeline(
             [
                 ("scaler", StandardScaler()),

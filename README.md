@@ -4,7 +4,7 @@
 
 - [Introduction](#introduction)
 - [Environment Setup](#environment-setup)
-- [Framework Execution Workflo](#framework-execution-workflow)
+- [Framework Execution Workflow](#framework-execution-workflow)
 - [Citting us](#citting-us)
 
 <a name="introduction"> </a>
@@ -49,11 +49,15 @@ You may execute the full pipeline in the order listed below or run specific modu
 ### 4. Computation of the $\mathcal{M}$ matrices (feature extraction)
 - Constructs high-order functional brain networks using the O-information (OI) metric to capture multi-node interactions.
 - Run `feature_extraction.py`. Note that this step needs the phenotypic associated with your dataset. The files correspondents to fMRI files from COBRE/ADHD-200 are available in assets folder (`fMRI_labels.csv` and `NYU_phenotypic.csv`).
+- `Computing_Hypergraph_Spectral_Features_(Mean_tubal_scalars_profiles ADHD-200).ipynb` notebook, located in `notebooks` folder presents a brief routine to compute for ADHD-200. 
 
 ### 5. Evaluation of Machine Learning Models
 - Run `python evaluate.py` to evaluate the selected ML models based on our hypergraph learning framework using 5-fold cross-validation. Please edit the code to set the dataset that you are using (COBRE/ADHD-200). This evaluation code is based on LASSO parameter $\textit{C}=1$.
 
-### 6. xxx
+### 6. Explainability and Interpretability Analysis
+
+- `Discriminative_ROIs_for_Patient_Characterization_based_on_brain_subnets.ipynb`
+- `Explainable_Analysis_based_on_HG_Learning_Framework.ipynb`
 
 <a name="citting-us"> </a>
 ## Citing us

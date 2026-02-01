@@ -18,3 +18,5 @@ torch
 optuna
 xgboost
 catboost
+shap
+SciencePlots
