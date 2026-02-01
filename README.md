@@ -56,13 +56,19 @@ You may execute the full pipeline in the order listed below or run specific modu
 
 ### 6. Explainability and Interpretability Analysis
 
+- `Computing_Hypergraph_Spectral_Features_(Mean_tubal_scalars_profiles ADHD-200).ipynb`
+    - Notebok with feature extraction applied to ADHD-200 dataset. 
 - `Discriminative_ROIs_for_Patient_Characterization_based_on_brain_subnets.ipynb`
+    - Notebok with functional connectivity derived from mean hypergraph spectral modes.
 - `Explainable_Analysis_based_on_HG_Learning_Framework.ipynb`
+    - Explainable SHAP analysis for best models evaluated within the framework. 
+- `Brain_Functional_Connectivity_based_on_Average_HG_Modes.ipynb`
+    - Brain connectome plot with top ROIs related to FC of COBRE and ADHD-200 dataset. 
 
 <a name="citting-us"> </a>
 ## Citing us
 
-TBD
+TBD 
 
 ## Acknowledgments
 
